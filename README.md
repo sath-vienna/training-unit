@@ -1,4 +1,4 @@
-# Sudan Club training materials
+# Sudanese Austrian Training Hub (SATH) materials
 
 ## Development
 
