@@ -45,7 +45,6 @@ jobs:
         else
           echo 'Content Exists'
         fi
-        echo "sudan-house-training.at" > naucse_build/CNAME
 
     - name: Fix hrefs paths
       run: |
