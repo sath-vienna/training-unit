@@ -1,0 +1,40 @@
+title: الدراسة الجامعية وفوق الجامعية في النمسا - فيينا
+subtitle: 2026 - مركز التدريب السوداني
+place: |
+  EoX
+timezone: Europe/Vienna
+default_time:
+  start: "18:00"
+  end: "20:00"
+description: |
+  الدراسة الجامعية وفوق الجامعية في النمسا: خطوات التقديم والمتطلبات الأساسية.
+long_description: |
+  <br>
+  يدعوكم مركز التدريب السوداني في فيينا (SATH Vienna) لحضور ورشة تعريفية شاملة بعنوان: <b>الدراسة الجامعية وفوق الجامعية في النمسا: خطوات التقديم والمتطلبات الأساسية</b>.
+  <br><br>
+  <b>محاور الورشة:</b>
+  <ul>
+    <li>طريقة التقديم للجامعات النمساوية وشروط القبول الأساسية</li>
+    <li>إجراءات ما بعد القبول والتقديم للإقامة الدراسية</li>
+    <li>الأوراق والمستندات المطلوبة ونصائح عملية من واقع التجربة</li>
+  </ul>
+  
+  للاستفسار والتواصل: <a href="mailto:sath.vienna@gmail.com">sath.vienna@gmail.com</a>
+derives: pyladies-en
+vars:
+  user-gender: f
+  pyladies: false
+  coach-present: true
+mentors:
+  - name: م. تقوى وراق (Tagwa Warrag)
+    img: img/team/tagwa.jpg
+    role: "أخصائية علوم البيانات والذكاء الاصطناعي بجامعة FH Joanneum بالنمسا"
+    links:
+      - mail: sath.vienna@gmail.com
+
+plan:
+  - title: الدراسة الجامعية وفوق الجامعية في النمسا
+    slug: study-in-austria
+    date: 2026-12-20
+    materials:
+      - lesson: beginners-en/study-in-austria
