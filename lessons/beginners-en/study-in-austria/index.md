@@ -9,6 +9,7 @@
 
 سيتلقى المشاركون في الورشة معلومات قيمة حول كيفية التخطيط للدراسة في النمسا بنجاح، مع إمكانية طرح الأسئلة والاستفسارات مباشرة خلال الجلسة.
 
-* **المواد والروابط المفيدة:**
-  * الموقع الرسمي للمنح الدراسية والبحثية في النمسا: [grants.at](https://grants.at/en/)
-  * البوابة الرسمية للدراسة في النمسا (OeAD): [studyinaustria.at](https://studyinaustria.at)
+* **المواد:**
+* الموقع الرسمي للمنح الدراسية والبحثية في النمسا: [grants.at](https://grants.at)
+* نظرة عامة على المنح الدراسية وبرامج التمويل (OeAD): [oead.at](https://oead.at/en/study-research-teaching/overview-grants-and-scholarships)
+* البوابة الرسمية للدراسة في النمسا (OeAD): [studyinaustria.at](https://studyinaustria.at)
