@@ -21,10 +21,10 @@ vars:
   coach-present: true
 mentors:
   - name: م. تقوى وراق (Tagwa Warrag)
-    img: img/team/unknown.png
+    img: img/team/tagwa.jpeg
     role: "أخصائية علوم البيانات والذكاء الاصطناعي بجامعة FH Joanneum بالنمسا"
     links:
-      - mail: sath.vienna@gmail.com
+      - linkedin: https://www.linkedin.com/in/tagwa-warrag-47327261/
 
 plan:
   - title: الدراسة الجامعية وفوق الجامعية في النمسا
